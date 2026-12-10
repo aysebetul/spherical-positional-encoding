@@ -54,12 +54,20 @@ SPE is:
 
 ## Installation
 
-Clone the repository and install it in editable mode:
+Install directly from GitHub:
+
+```bash
+python -m pip install git+https://github.com/aysebetul/spherical-positional-encoding.git
+```
+
+### Editable install for development
+
+Clone the repository if you want to modify the source code locally:
 
 ```bash
 git clone https://github.com/aysebetul/spherical-positional-encoding.git
 cd spherical-positional-encoding
-pip install -e .
+python -m pip install -e .
 ```
 
 ## Quick start
