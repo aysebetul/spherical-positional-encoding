@@ -49,7 +49,7 @@ class SphericalPositionalEncoding(nn.Module):
         aliases: Mapping[str, str] | None = None,
         dropout: float = 0.0,
         base: float = 10_000.0,
-        spatial_scale: float = 180.0 / math.pi
+        spatial_scale: float = 1.0
     ) -> None:
         super().__init__()
         if embedding_dim % 4:
