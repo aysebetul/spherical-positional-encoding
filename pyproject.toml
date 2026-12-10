@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spherical-positional-encoding"
+version = "0.1.0"
+description = "Spherical and temporal positional encodings for EEG"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mne", "numpy", "torch"]
+
+[tool.setuptools]
+packages = ["spherical_positional_encoding"]
+package-dir = {spherical_positional_encoding = "src"}
